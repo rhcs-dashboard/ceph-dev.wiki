@@ -1,5 +1,5 @@
 * Start Kafka by doing `docker-compose up -d kafka`. UI will be available in localhost:8082 where we can check the health of kafka service
-* Create a topic in Kafka with the same topic name which we will create on the ceph rgw topic as well. 
+* Create a topic in Kafka with the same topic name which we will create on the ceph rgw as well. 
         * To create a topic in Kafka, you can either use UI to create it, or from CLI, go inside the kafka container and then use `kafka-topic` to create it
 
         docker exec -it kafka bash
