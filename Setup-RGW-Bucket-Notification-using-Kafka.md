@@ -6,9 +6,8 @@
         docker exec -it kafka bash
         kafka-topic --create --bootstrap-server localhost:9082 --topic ui-topic
 
-* Then create a topic in the UI with the same name with ssl disabled and `persistent: true`
-* Create a topic in the rgw with the same name as the kafka topic which is `ui-topic`
-* Create a notification.
+* Create a topic in the rgw with the same name as the kafka topic which is `ui-topic` with ssl disabled and `persistent: true`
+* Create a notification config json file.
 ```
 [root@ceph ceph]# cat notification_config.json 
 {
