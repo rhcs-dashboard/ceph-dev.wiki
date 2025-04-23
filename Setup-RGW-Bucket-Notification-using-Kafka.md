@@ -4,7 +4,7 @@
 * To create a topic in Kafka, you can either use UI to create it, or from CLI, go inside the kafka container and then use `kafka-topic` to create it
 
         docker exec -it kafka bash
-        kafka-topic --create --bootstrap-server localhost:9082 --topic ui-topic
+        kafka-topics --create --bootstrap-server localhost:9082 --topic ui-topic
 
 * Create a topic in the rgw with the same name as the kafka topic which is `ui-topic` with ssl disabled and `persistent: true`
 * Create a notification config json file.
