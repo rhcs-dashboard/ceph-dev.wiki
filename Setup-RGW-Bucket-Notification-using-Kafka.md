@@ -7,7 +7,7 @@
         kafka-topics --create --bootstrap-server localhost:9082 --topic ui-topic
 
 * Create a topic in the rgw with the same name as the kafka topic which is `ui-topic` with ssl disabled and `persistent: true`
-* Create a notification config json file.
+* Create a notification config json file inside ceph folder
 ```
 [root@ceph ceph]# cat notification_config.json 
 {
