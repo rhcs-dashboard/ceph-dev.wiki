@@ -2,8 +2,6 @@
 
 When adding new API endpoints, it's likely that you'll need the underlying Python bindings that you can then invoke in the API controller. This guide provides a very high level overview how you can sanity check any new bindings that you add. In this guide we focus on the RBD mirroring component, however the steps will be valid for any component.
 
-## Prerequistics
-
 1. Make sure that you have the latest code checked out
 2. If you are making changes to the C/C++ files then you'll have to first compile the Ceph code so you can create the Python binding, however, as in our case the C/C++ symbols are already exposed, so we just add bindings to the pyx files e.g. src/pybind/rbd/rbd.pyx then we build the Python modules with ninja e.g. cd <source>/build; ninja -j20 cython_rbd
 
