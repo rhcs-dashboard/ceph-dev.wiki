@@ -5,7 +5,7 @@ When adding new API endpoints, it's likely that you'll need the underlying Pytho
 ## Prerequistics
 
 1. Make sure that you have the latest code checked out
-2. If you are making changes to the C/C++ files then you'll have to first compile the Ceph code so you can create the Python binding, however, as in our case the C/C++ symbols are already exposed, so we just add binding to the pyx files e.g. src/pybind/rbd/rbd.pyx then we build the Python modules with ninja e.g. cd <source>/build; ninja -j20 cython_rbd
+2. If you are making changes to the C/C++ files then you'll have to first compile the Ceph code so you can create the Python binding, however, as in our case the C/C++ symbols are already exposed, so we just add bindings to the pyx files e.g. src/pybind/rbd/rbd.pyx then we build the Python modules with ninja e.g. cd <source>/build; ninja -j20 cython_rbd
 
 Note: These steps will not work in ceph-dev as the ninja command may not have all the dependencies, so these are general steps that you'd run on a machine where you build Ceph.
 ```
@@ -43,7 +43,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> print([m for m in dir(rbd.Group) if 'mirror_group' in m])
 ['aio_mirror_group_create_snapshot', 'aio_mirror_group_get_info', 'mirror_group_create_snapshot', 'mirror_group_demote', 'mirror_group_disable', 'mirror_group_enable', 'mirror_group_get_global_status', 'mirror_group_get_info', 'mirror_group_get_instance_id', 'mirror_group_promote', 'mirror_group_resync']
 ```
-6. At this point we are ready to thoroughly tests the newly added Python bindings e.g.
+6. At this point we are ready to thoroughly test the newly added Python bindings e.g.
 
 ```
 python3 -c "
